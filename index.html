@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+  <head>
+<title> calculator</title>
+<style>
+  body{
+    background-color: rgb(40,40,40);
+    text-align: center;
+    
+    
+    
+  }
+  .bar{
+    background-color: rgba(0, 0, 0, 0.593);
+    color: white;
+    margin-top: 30px;
+    margin-bottom: 5px;
+    height:50px;
+    width: 220px;
+    border: radius 15px;
+    font-size: 25px;
+    border: none;
+  }
+ 
+  .main{
+    background-color: grey;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    border: none;
+     margin-right: 6px;
+  
+
+    
+  }
+  .side{
+    background-color: orange;
+     height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    font-size: 25px;
+    cursor: pointer;
+    border: none;
+    margin-right: 6px;
+
+  }
+  .mid{
+     background-color:rgba(0, 0, 0, 0.593);
+     color: white;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    font-size: 25px;
+    cursor: pointer;
+    border: none;
+    margin-right: 6px;
+    
+
+  }
+  .spec{
+      background-color:rgba(0, 0, 0, 0.593);
+     color: white;
+    height: 55px;
+    width: 105px;
+    border-radius: 35px;
+    font-size: 25px;
+    cursor: pointer;
+    border: none;
+
+    margin-right: 8px;
+  }
+
+
+</style>
+  </head>
+    <body>
+      <input class="bar" type="text"  id="display" placeholder="|" readonly>
+
+
+      <p>   <button class="main" onclick=" calculation='';
+                                            document.getElementById('display').value=calculation; "
+                        > C</button> 
+                  <button  class="main" onclick=" calculation=calculation.slice(0,-1);
+                   document.getElementById('display').value=calculation;
+                                                   console.log(calculation);
+                
+                       " > Del</button> 
+                        <button class="main" onclick=" calculation=calculation/100;
+                         document.getElementById('display').value=calculation;
+                                           console.log(calculation);
+                       " > %</button> 
+                       <button class="side" onclick=" calculation+=' / ';
+                        document.getElementById('display').value=calculation;
+                      console.log(calculation);">/</button>
+
+
+                      </p>
+   <p>  <button  class="mid" onclick="calculation+=1;
+    document.getElementById('display').value=calculation;
+                         console.log(calculation);">1</button>
+      <button  class="mid" onclick="calculation+=2;
+       document.getElementById('display').value=calculation;
+                         console.log(calculation);">2</button>
+      <button  class= "mid" onclick="calculation+=3;
+       document.getElementById('display').value=calculation;
+                         console.log(calculation);">3</button>
+      <button  class="side" onclick=" calculation+=' + ';
+       document.getElementById('display').value=calculation;
+                      console.log(calculation);">+</button></p>
+
+
+        <p>     <button class="mid" onclick="calculation+=4;
+         document.getElementById('display').value=calculation;
+                         console.log(calculation);">4</button>
+      <button class="mid" onclick="calculation+=5;
+       document.getElementById('display').value=calculation;
+                         console.log(calculation);">5</button>
+      <button class="mid" onclick="calculation+=6;
+       document.getElementById('display').value=calculation;
+                         console.log(calculation);">6</button>
+      <button  class="side"  onclick=" calculation+=' - '
+       document.getElementById('display').value=calculation;
+                      console.log(calculation);">-</button></p>  
+                      
+                      
+        
+        <p>     <button class="mid" onclick="calculation+=7;
+         document.getElementById('display').value=calculation;
+                         console.log(calculation);">7</button>
+      <button class="mid" onclick="calculation+=8;
+       document.getElementById('display').value=calculation;
+                         console.log(calculation);">8</button>
+      <button  class="mid" onclick="calculation+=9;
+       document.getElementById('display').value=calculation;
+                         console.log(calculation);">9</button>
+      <button class="side" onclick=" calculation+=' * ';
+       document.getElementById('display').value=calculation;
+                      console.log(calculation);">x</button>   </p>
+
+                        
+        <p>     <button class="spec" onclick="calculation+=0;
+         document.getElementById('display').value=calculation;
+                         console.log(calculation);">0</button>
+      <button class="mid" onclick="calculation+='.';
+       document.getElementById('display').value=calculation;
+                         console.log(calculation);">.</button>
+      <button class="mid" onclick="  eval(calculation);
+                       calculation=eval(calculation);
+                        document.getElementById('display').value=calculation;
+                         console.log(calculation);">=</button>
+        </p>
+
+
+
+
+<script>
+  let calculation='';
+  setInterval(function () {
+    let display = document.getElementById("display");
+
+    if (display.value === "") {
+        display.placeholder =
+            display.placeholder === "|" ? "" : "|";
+    }
+}, 500);
+
+</script>
+    </body>
+ 
+</html>
