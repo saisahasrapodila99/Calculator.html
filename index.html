@@ -2,13 +2,16 @@
 <html>
   <head>
 <title> calculator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
   body{
     background-color: rgb(40,40,40);
     text-align: center;
-    
-    
-    
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin:0;
   }
   .bar{
     background-color: rgba(0, 0, 0, 0.593);
@@ -76,7 +79,7 @@
 </style>
   </head>
     <body>
-      <input class="bar" type="text"  id="display" placeholder="|" readonly>
+    <div> <input class="bar" type="text"  id="display" placeholder="|" readonly>
 
 
       <p>   <button class="main" onclick=" calculation='';
@@ -151,6 +154,7 @@
                         document.getElementById('display').value=calculation;
                          console.log(calculation);">=</button>
         </p>
+    </div>
 
 
 
